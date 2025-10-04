@@ -1,6 +1,6 @@
 # LiveLinkFace ARKit Receiver for Blender
 
-![livelinkface_arkit_receiver](https://github.com/user-attachments/assets/aaaebb34-57ac-4068-a26a-9fd43c8bfbeb)
+![livelinkface_arkit_receiver](livelinkface_arkit_receiver.gif)
 
 **LiveLinkFace ARKit Receiver** は、iPhone の **Live Link Face** アプリから送信されるフェイシャルトラッキングデータを **Blender** に受信し、シェイプキーへ自動的に適用するアドオンです。
 

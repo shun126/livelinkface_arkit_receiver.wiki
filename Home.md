@@ -23,13 +23,9 @@
 
 # 🧩 Installation
 
-1. Download or clone this repository.  
-   ```bash
-   git clone https://github.com/shun126/livelinkface_arkit_receiver.git
-   ```
-1. Open Blender and go to `Edit > Preferences > Add-ons > Install...`  
-1. Select the downloaded `.zip` file and install it.  
-1. Enable the checkbox for **LiveLinkFace ARKit Receiver**.  
+1. [Download the file](https://github.com/shun126/livelinkface_arkit_receiver/archive/refs/heads/main.zip)
+Open Blender and drag and drop the downloaded .zip file into Blender.
+1. Check the "LiveLinkFace ARKit Receiver" checkbox and activate it.
 
 # 📡 How to Use
 ## 1. iPhone Settings
